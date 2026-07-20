@@ -1,0 +1,83 @@
+{
+  "users": [
+    {
+      "id": "usr_admin_01",
+      "fullName": "Administrador HomeStyle",
+      "email": "admin@homestyle.com",
+      "password": "$2a$10$W94jaqjzIoRuuXcYnVW1De0Jwq3mkxoQFB/ZL3VfMaYvli4UI6JUu",
+      "role": "ADMIN",
+      "createdAt": "2026-07-20T02:45:19.805Z"
+    },
+    {
+      "id": "usr_user_01",
+      "fullName": "Cliente Ejemplo",
+      "email": "user@homestyle.com",
+      "password": "$2a$10$SjOgBAl9nbC9DAr4MDfEXOxkDZI1kwLHwUJmcUoOjHv5wl7eGbkcS",
+      "role": "USER",
+      "createdAt": "2026-07-20T02:45:19.806Z"
+    }
+  ],
+  "collections": [
+    {
+      "id": 1,
+      "ref": "REF_OC001",
+      "tag": "URBAN_CHAOS",
+      "name": "URBAN CHAOS",
+      "desc": "Cortes asimétricos y texturas de asfalto.",
+      "imageUrl": "/assets/images/sudadera_brutalista.png",
+      "price": 128000,
+      "publishedAt": "2026-07-18T02:45:19.806Z",
+      "specs": {
+        "material": "Algodón Pesado",
+        "gsm": 400,
+        "fit": "Oversized"
+      }
+    },
+    {
+      "id": 2,
+      "ref": "REF_IC401",
+      "tag": "INDUSTRIAL_CORE",
+      "name": "INDUSTRIAL CORE",
+      "desc": "Inspirado en maquinaria pesada y zonas de carga.",
+      "imageUrl": "/assets/images/chamarra_negra.png",
+      "price": 185000,
+      "publishedAt": "2026-07-18T02:45:19.806Z",
+      "specs": {
+        "material": "Lona Impermeable",
+        "gsm": 450,
+        "fit": "Boxy"
+      }
+    },
+    {
+      "id": 3,
+      "ref": "REF_TS_M1",
+      "tag": "TECH_SHELL",
+      "name": "TECH SHELL",
+      "desc": "Máximo rendimiento en condiciones hostiles.",
+      "imageUrl": "/assets/images/camiseta_gris.png",
+      "price": 210000,
+      "publishedAt": "2026-07-18T02:45:19.806Z",
+      "specs": {
+        "material": "Nylon Ripstop",
+        "gsm": 320,
+        "fit": "Technical"
+      }
+    },
+    {
+      "id": 4,
+      "ref": "REF_MV_21",
+      "tag": "MINIMAL_VOID",
+      "name": "MINIMAL VOID",
+      "desc": "Sin branding, sin ruido. Solo forma y tela.",
+      "imageUrl": "/assets/images/pantalon_cargo.png",
+      "price": 95000,
+      "publishedAt": "2026-07-18T02:45:19.806Z",
+      "specs": {
+        "material": "Algodón Peinado",
+        "gsm": 350,
+        "fit": "Relaxed"
+      }
+    }
+  ],
+  "orders": []
+}
